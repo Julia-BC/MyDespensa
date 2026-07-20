@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://tools.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:layout_marginHorizontal="16dp"
+    android:layout_marginVertical="8dp"
+    android:background="@drawable/popup_background"
+    android:backgroundTint="@color/Primary_4">
+
+    <TextView
+        android:id="@+id/textDiaSemana"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="SEGUNDA - FEIRA"
+        android:textColor="@color/White"
+        android:textSize="20sp"
+        android:textStyle="bold"
+        android:gravity="center"
+        android:padding="16dp"
+        android:background="@drawable/popup_background"
+        android:backgroundTint="@color/Primary_1" />
+
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/recyclerViewReceitasDoDia"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:padding="12dp"
+        android:clipToPadding="false"
+        tools:itemCount="2"
+        tools:listitem="@layout/component_cardapio_receita_item" />
+
+</LinearLayout>

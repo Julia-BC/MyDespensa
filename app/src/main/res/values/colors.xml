@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="Background">#EED9B9</color>
+    <color name="White">#FFFFFFFF</color>
+    <color name="Black">#000000</color>
+    <color name="Primary_1">#5E0006</color>
+    <color name="Primary_2">#9B0F06</color>
+    <color name="Primary_3">#D53E0F</color>
+    <color name="Primary_4">#C48B8B</color>
+    <color name="White_67">#ABFFFFFF</color>
+
+    <color name="nav_indicador_claro">#33FFFFFF</color>
+
+</resources>

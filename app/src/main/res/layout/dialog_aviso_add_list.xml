@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:orientation="vertical"
+    android:padding="20dp"
+    android:background="@drawable/popup_background">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center"
+        android:orientation="vertical"
+        android:padding="24dp"
+        android:background="@drawable/box_aviso_background">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="AVISO!"
+            android:textSize="24sp"
+            android:gravity="center"
+            android:textColor="@color/Black"/>
+
+
+        <TextView
+            android:id="@+id/textAviso"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="O @id/item_nome está com apenas 1 unidade."
+            android:textSize="20sp"
+            android:gravity="center"
+            android:textColor="@color/Black"
+            android:paddingTop="15dp"/>
+
+        <TextView
+            android:id="@+id/textAddLista"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Deseja adicionar esse item na lista de compras?"
+            android:textSize="20sp"
+            android:gravity="center"
+            android:textColor="@color/Black"/>
+
+    </LinearLayout>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center"
+        android:orientation="horizontal"
+        android:paddingTop="24dp"
+        android:paddingBottom="8dp">
+
+        <androidx.appcompat.widget.AppCompatButton
+            android:id="@+id/buttonNao"
+            android:layout_width="0dp"
+            android:layout_height="50dp"
+            android:layout_weight="1"
+            android:layout_marginEnd="12dp"
+            android:background="@drawable/bottom_background"
+            android:text="Não"
+            android:textAllCaps="false"
+            android:textColor="@color/Primary_1"
+            android:textSize="20sp"/>
+
+        <androidx.appcompat.widget.AppCompatButton
+            android:id="@+id/buttonSim"
+            android:layout_width="0dp"
+            android:layout_height="50dp"
+            android:layout_weight="1"
+            android:layout_marginStart="12dp"
+            android:background="@drawable/bottom_background"
+            android:text="Sim"
+            android:textAllCaps="false"
+            android:textColor="@color/Primary_1"
+            android:textSize="20sp"/>
+
+    </LinearLayout>
+
+</LinearLayout>

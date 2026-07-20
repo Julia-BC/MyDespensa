@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:layout_marginBottom="12dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center_vertical"
+        android:padding="12dp"
+        android:background="@drawable/item_cardapio_top_background"
+        android:backgroundTint="@color/Primary_2">
+
+        <ImageView
+        android:layout_width="28dp"
+        android:layout_height="28dp"
+        android:src="@drawable/icon_cooking_pot"
+        app:tint="@color/White" />
+
+        <TextView
+            android:id="@+id/textNomeReceitaCardapio"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="12dp"
+            android:text="Macarrão"
+            android:textColor="@color/White"
+            android:textSize="18sp"
+            android:textStyle="bold" />
+    </LinearLayout>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="12dp"
+        android:background="@drawable/item_cardapio_background"
+        android:backgroundTint="@color/Primary_3">
+
+        <TextView
+        android:id="@+id/labelIngredientes"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="INGREDIENTES:"
+        android:textColor="@color/White"
+        android:textSize="14sp"
+        android:textStyle="bold" />
+
+        <TextView
+            android:id="@+id/textIngredientesCardapio"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="2dp"
+            android:text="Macarrão\nExtrato de tomate"
+            android:textColor="@color/White"
+            android:textSize="14sp" />
+    </LinearLayout>
+
+</LinearLayout>

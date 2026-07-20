@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="80dp"
+    android:background="@drawable/topbar_background"
+    android:padding="15dp">
+
+    <ImageButton
+        android:id="@+id/buttonMenu"
+        android:layout_width="40dp"
+        android:layout_height="40dp"
+        android:layout_centerVertical="true"
+        android:background="@android:color/transparent"
+        android:src="@android:drawable/ic_menu_sort_by_size"/>
+
+    <ImageButton
+        android:id="@+id/buttonSearch"
+        android:layout_width="40dp"
+        android:layout_height="40dp"
+        android:layout_alignParentEnd="true"
+        android:layout_centerVertical="true"
+        android:background="@android:color/transparent"
+        android:src="@android:drawable/ic_menu_search"/>
+
+    <EditText
+        android:id="@+id/inputPesquisa"
+        android:layout_width="match_parent"
+        android:layout_height="45dp"
+        android:layout_toEndOf="@id/buttonMenu"
+        android:layout_toStartOf="@id/buttonSearch"
+        android:layout_centerVertical="true"
+        android:layout_marginStart="15dp"
+        android:layout_marginEnd="15dp"
+        android:background="@drawable/input_background"
+        android:hint="Pesquisar na despensa..."
+        android:textColor="@color/Black"
+        android:textColorHint="@color/White_67"
+        android:textSize="16sp"
+        android:paddingStart="15dp"
+        android:paddingEnd="15dp"
+        android:inputType="text"
+        android:maxLines="1"
+        android:visibility="gone" />
+
+</RelativeLayout>

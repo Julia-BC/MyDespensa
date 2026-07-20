@@ -1,0 +1,170 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="wrap_content"
+    android:layout_height="450dp"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:orientation="vertical"
+    android:padding="20dp"
+    android:gravity="center"
+    android:background="@drawable/popup_background">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center_vertical"
+        android:layout_marginBottom="15dp">
+
+        <EditText
+            android:id="@+id/editNome"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="@drawable/input_background"
+            android:hint="Nome"
+            android:inputType="text"
+            android:gravity="center"
+            android:textColor="@color/Black"
+            android:textColorHint="@color/Black"
+            android:textSize="22dp"
+            android:padding="10dp" />
+
+        <ImageView
+            android:id="@+id/btnExcluir"
+            android:layout_width="32dp"
+            android:layout_height="32dp"
+            android:layout_marginStart="10dp"
+            android:src="@drawable/icon_trash"
+            android:visibility="gone"
+            android:clickable="true"
+            android:focusable="true"/>
+
+    </LinearLayout>
+
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="55dp"
+        android:background="@drawable/input_background"
+        android:layout_marginBottom="16dp"
+        android:paddingStart="16dp"
+        android:paddingEnd="16dp">
+
+        <ImageView
+            android:id="@+id/btnDiminuir"
+            android:layout_width="32dp"
+            android:layout_height="32dp"
+            android:layout_alignParentStart="true"
+            android:layout_centerVertical="true"
+            android:src="@drawable/icon_arrow_down"
+            android:contentDescription="Diminuir"
+            android:clickable="true"
+            android:focusable="true"/>
+
+        <EditText
+            android:id="@+id/editQuantidade"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:layout_toEndOf="@id/btnDiminuir"
+            android:layout_toStartOf="@id/btnAumentar"
+            android:background="@android:color/transparent"
+            android:hint="Quantidade"
+            android:gravity="center"
+            android:textColor="@color/Black"
+            android:textColorHint="@color/Black"            android:textSize="22dp"
+            android:inputType="number"/>
+
+        <ImageView
+            android:id="@+id/btnAumentar"
+            android:layout_width="32dp"
+            android:layout_height="32dp"
+            android:layout_alignParentEnd="true"
+            android:layout_centerVertical="true"
+            android:src="@drawable/icon_arrow_up"
+            android:contentDescription="Aumentar"
+            android:clickable="true"
+            android:focusable="true"/>
+    </RelativeLayout>
+
+    <EditText
+        android:id="@+id/editValidade"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="@drawable/input_background"
+        android:hint="Validade"
+        android:inputType="number" android:gravity="center"
+        android:textColor="@color/Black"
+        android:textColorHint="@color/Black"
+        android:textSize="22dp"
+        android:padding="10dp"
+        android:layout_marginBottom="15dp"/>
+
+    <RelativeLayout
+        android:id="@+id/layoutCategoria"
+        android:layout_width="match_parent"
+        android:layout_height="55dp"
+        android:background="@android:color/transparent"
+        android:paddingStart="16dp"
+        android:paddingEnd="16dp"
+        android:clickable="true"
+        android:focusable="true"
+        android:layout_marginBottom="40dp">
+
+        <ImageView
+            android:id="@+id/iconCategoria"
+            android:layout_width="28dp"
+            android:layout_height="28dp"
+            android:layout_alignParentStart="true"
+            android:layout_centerVertical="true"
+            android:src="@drawable/icon_tag"
+            app:tint="@color/White_67" />
+        <TextView
+            android:id="@+id/textCategoria"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_toEndOf="@id/iconCategoria"
+            android:layout_centerVertical="true"
+            android:layout_marginStart="16dp"
+            android:text="Categoria"
+            android:textColor="@color/White"
+            android:textSize="18sp" />
+
+        <ImageView
+            android:layout_width="24dp"
+            android:layout_height="24dp"
+            android:layout_alignParentEnd="true"
+            android:layout_centerVertical="true"
+            android:src="@drawable/icon_arrow_right"
+            app:tint="@color/White_67" />
+    </RelativeLayout>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center"
+        android:orientation="horizontal" >
+
+        <androidx.appcompat.widget.AppCompatButton
+            android:id="@+id/buttonCancelar"
+            android:layout_width="0dp"
+            android:layout_height="50dp"
+            android:layout_weight="1"
+            android:layout_marginEnd="12dp"
+            android:background="@drawable/bottom_background"
+            android:text="Cancelar"
+            android:textAllCaps="false"
+            android:textColor="@color/Primary_1"
+            android:textSize="16sp"/>
+
+        <androidx.appcompat.widget.AppCompatButton
+            android:id="@+id/buttonSalvar"
+            android:layout_width="0dp"
+            android:layout_height="50dp"
+            android:layout_weight="1"
+            android:layout_marginStart="6dp"
+            android:background="@drawable/bottom_background"
+            android:text="Salvar"
+            android:textAllCaps="false"
+            android:textColor="@color/Primary_1"
+            android:textSize="16sp"/>
+    </LinearLayout>
+
+</LinearLayout>

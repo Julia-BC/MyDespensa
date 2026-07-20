@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    xmlns:toos="http://schemas.android.com/tools"
+    android:padding="20dp"
+    android:background="@drawable/popup_background">
+
+    <TextView
+        android:id="@+id/textTituloDialog"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Categorias"
+        android:textSize="20sp"
+        android:textStyle="bold"
+        android:textColor="@color/White"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent" />
+
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/recyclerViewCategoriasDialog"
+        android:layout_width="match_parent"
+        android:layout_height="250dp"
+        android:layout_marginTop="16dp"
+        android:layout_marginBottom="16dp"
+        app:layout_constraintTop_toBottomOf="@id/textTituloDialog"
+        app:layout_constraintBottom_toTopOf="@id/buttonNewCategory"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        toos:listitem="@layout/component_category_view" />
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/buttonNewCategory"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Nova Categoria"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            android:textColor="@color/White"
+            android:backgroundTint="@color/Primary_1"
+            android:padding="12dp"
+
+            app:icon="@drawable/icon_plus_add"
+            app:iconGravity="textStart"
+            app:iconTint="@color/White"
+            app:iconSize="20dp"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/recyclerViewCategoriasDialog" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>
